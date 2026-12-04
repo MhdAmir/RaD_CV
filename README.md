@@ -3,6 +3,11 @@
 Kumpulan script riset computer vision untuk CCTV: deteksi orang/HP, klasifikasi,
 pose, benchmark PyTorch vs TensorRT, dan multi-stream inference.
 
+> **Hasil terbaru ada di [optimized_flow](optimized_flow/README.md).** Dengan NVDEC zero-copy + TensorRT,
+> satu laptop RTX 4050 menjalankan 8 kamera 1080p × 25 fps (yolo11m) dengan 0,1% frame terbuang dan CPU sekitar 1 core.
+>
+> ![Sebelum vs sesudah](optimized_flow/charts/summary_before_after.png)
+
 ## Struktur Folder
 
 ```
@@ -20,6 +25,7 @@ research_amir/
 │   └── depth/              #   YOLO + depth
 ├── benchmarks/             # Script benchmark batching + hasil CSV/PNG + report
 ├── tools/                  # Script utilitas (mis. rapikan dataset)
+├── optimized_flow/         # NVDEC zero-copy + TensorRT multi-kamera (lihat README di dalamnya)
 ├── docs/how-to-run.md      # Dokumentasi detail opsi tiap script
 └── requirements/           # Daftar package per venv
 ```
